@@ -1,0 +1,53 @@
+name: Feature request
+description: Suggest an idea for a mob, or an improvement to an existing feature.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are welcome! A few things about what MobTweaks is (and isn't) help keep requests on track:
+
+        - It **reworks vanilla mobs**. It doesn't add new mobs, dimensions or big new content.
+        - Changes should **tie into the sandbox**: give players new reasons, decisions or connections between systems, not just cosmetic tweaks.
+        - Every feature gets **a config toggle**, so players who don't want it can turn it off.
+        - It must stay **light on performance**, even with many mobs loaded.
+        - It's for **Fabric** on **current Minecraft versions**. Requests for Forge/NeoForge ports or older versions will be closed.
+        - Please don't ask for release dates ("ETA?"). Features ship when they're ready.
+  - type: checkboxes
+    id: etiquette
+    attributes:
+      label: Before you suggest
+      options:
+        - label: I searched the [existing issues](https://github.com/MylesGit/MobTweaks/issues?q=is%3Aissue) (open and closed) and this hasn't been suggested yet.
+          required: true
+        - label: I checked the [features list](https://github.com/MylesGit/MobTweaks#readme) and this isn't already in the mod.
+          required: true
+        - label: This is one idea. (Please open separate issues for separate ideas.)
+          required: true
+  - type: input
+    id: mob
+    attributes:
+      label: Which mob?
+      placeholder: "Parrots"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would this add to the game?
+      description: Describe the situation in your game where you wanted this, and how it would change how you play. The "why" matters more than the exact solution.
+      placeholder: Parrots don't do much once tamed, so I never bother keeping one...
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How do you imagine it working? Real-world animal behavior that inspired it is welcome too.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Anything you tried instead?
+      description: Other mods, data packs or workarounds you've used for this.

@@ -1,0 +1,59 @@
+name: Mod compatibility problem
+description: MobTweaks breaks, or is broken by, another mod or resource pack.
+labels: ["compatibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        MobTweaks changes vanilla mobs, so mods that change the same mobs can clash. [COMPATIBILITY.md](https://github.com/MylesGit/MobTweaks/blob/main/COMPATIBILITY.md) lists every mixin and what each feature relies on, and the README's Compatibility section covers known mods.
+
+        Turning off the related MobTweaks config option is often a quick workaround while it's being looked at.
+  - type: checkboxes
+    id: etiquette
+    attributes:
+      label: Before you report
+      options:
+        - label: I searched the [existing issues](https://github.com/MylesGit/MobTweaks/issues?q=is%3Aissue) and this hasn't been reported yet.
+          required: true
+        - label: I'm using the latest version of MobTweaks and of the other mod.
+          required: true
+        - label: The problem goes away when I remove the other mod (or resource pack).
+          required: true
+  - type: input
+    id: other-mod
+    attributes:
+      label: Other mod or resource pack, and its version
+      placeholder: "Fresh Animations 1.10.4 with Entity Model Features 3.0.1"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happens with both installed?
+      description: What goes wrong, and which mob or MobTweaks feature is involved? Screenshots or a short video help.
+    validations:
+      required: true
+  - type: dropdown
+    id: toggle
+    attributes:
+      label: Does turning off the related MobTweaks option fix it?
+      options:
+        - "Yes"
+        - "No"
+        - I'm not sure which option it is
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log or crash report
+      description: Upload `logs/latest.log` (or the crash report) to [mclo.gs](https://mclo.gs) and paste the link here.
+      placeholder: https://mclo.gs/...
+  - type: dropdown
+    id: minecraft
+    attributes:
+      label: Minecraft version
+      options:
+        - "26.2"
+    validations:
+      required: true

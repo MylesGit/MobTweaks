@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Features and config options
+    url: https://github.com/MylesGit/MobTweaks#readme
+    about: What every feature does, its config option, and how to test it in game.
+  - name: Compatibility notes
+    url: https://github.com/MylesGit/MobTweaks/blob/main/COMPATIBILITY.md
+    about: Every mixin and vanilla assumption MobTweaks relies on, for modpack makers and mod developers.
