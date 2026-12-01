@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_guano": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mobtweaks:guano"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mobtweaks:gunpowder_from_guano"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_guano"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mobtweaks:gunpowder_from_guano"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "mobtweaks:block/fish_roe",
+  "textures": {
+    "roe": "mobtweaks:block/fish_roe_salmon"
+  }
+}

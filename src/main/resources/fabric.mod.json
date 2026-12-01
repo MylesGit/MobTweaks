@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "mobtweaks",
+  "version": "${version}",
+  "name": "MobTweaks",
+  "description": "Vanilla-friendly mob tweaks: pig litters, no wool from dead sheep, wild cats, creepers that spare your items and set each other off, passive endermen, no friendly fire for pets, calamari from squid, wild cave spiders, better snow golems, useful bats, predators that don't wipe out their prey, polar bears you can breed, slow natural breeding for wild animals, baby spiders that hatch from egg sacs, a Potion of Haste brewed from silverfish scales, sturdier adult zombies, web-shooting spiders, skeletons that keep their distance, prey that flees its hunters, wolf packs, llamas that guard livestock, truffle-hunting pigs, drowned that drag swimmers under, smarter phantoms, schooling fish and fish ponds, herds that stay together, wary rabbits, and smaller bees with bigger colonies that forage, fly and guard their hives like real bees.",
+  "authors": [
+    "MylesGit"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.mobtweaks.MobTweaks"
+    ],
+    "modmenu": [
+      "com.mobtweaks.client.MobTweaksModMenu"
+    ],
+    "client": [
+      "com.mobtweaks.client.MobTweaksClient"
+    ]
+  },
+  "mixins": [
+    "mobtweaks.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "yet_another_config_lib_v3": ">=3.9.7"
+  }
+}

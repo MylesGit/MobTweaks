@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "fish=cod": {
+      "model": "mobtweaks:block/fish_roe_cod"
+    },
+    "fish=salmon": {
+      "model": "mobtweaks:block/fish_roe_salmon"
+    },
+    "fish=tropical": {
+      "model": "mobtweaks:block/fish_roe_tropical"
+    }
+  }
+}

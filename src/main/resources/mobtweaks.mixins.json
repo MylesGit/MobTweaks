@@ -1,0 +1,39 @@
+{
+  "required": true,
+  "package": "com.mobtweaks.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "AnimalMixin",
+    "BatMixin",
+    "BeeAccessor",
+    "BeeMixin",
+    "BeePollinateGoalMixin",
+    "BeehiveBlockEntityMixin",
+    "ItemEntityMixin",
+    "LlamaMixin",
+    "MineShaftCorridorMixin",
+    "MobAccessor",
+    "MobMixin",
+    "PhantomAccessor",
+    "PhantomMixin",
+    "PolarBearMixin",
+    "SnowballMixin"
+  ],
+  "client": [
+    "client.EyesLayerMixin",
+    "client.IronGolemModelMixin",
+    "client.IronGolemRenderStateMixin",
+    "client.IronGolemRendererMixin",
+    "client.LivingEntityRendererMixin",
+    "client.LlamaRenderStateMixin",
+    "client.LlamaRendererMixin",
+    "client.PhantomModelMixin",
+    "client.PhantomRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

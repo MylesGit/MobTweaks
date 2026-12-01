@@ -1,0 +1,15 @@
+{
+  "wolf_pack.howl": {
+    "sounds": [
+      {
+        "name": "mobtweaks:wolf_pack/howl1",
+        "attenuation_distance": 64
+      },
+      {
+        "name": "mobtweaks:wolf_pack/howl2",
+        "attenuation_distance": 64
+      }
+    ],
+    "subtitle": "subtitles.mobtweaks.wolf_pack.howl"
+  }
+}
