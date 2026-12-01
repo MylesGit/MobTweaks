@@ -1,7 +1,5 @@
 # MobTweaks
 
-By **MylesGit**.
-
 A Fabric mod for Minecraft **26.2** with small, vanilla-friendly mob changes:
 
 - **Pig litters:** breeding two pigs gives 2–4 piglets instead of one, and so does wild pigs breeding on their own. Breeding XP, the parents' cooldown and the stats and advancements still happen once, as in vanilla. Each piglet gets its pig variant the vanilla way.
