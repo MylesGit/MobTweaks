@@ -57,7 +57,7 @@ jar {
 	def projectName = project.name
 	inputs.property "projectName", projectName
 
-	from("COPYING", "COPYING.LESSER") {
+	from("LICENSE", "COPYING") {
 		rename { "${it}_$projectName" }
 	}
 }

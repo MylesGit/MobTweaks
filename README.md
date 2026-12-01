@@ -333,4 +333,4 @@ These sound files are not covered by the LGPL license that applies to the rest o
 
 MobTweaks is free software: you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version (`LGPL-3.0-or-later`).
 
-It is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See [`COPYING.LESSER`](COPYING.LESSER) and [`COPYING`](COPYING) (the GNU General Public License, which the LGPL builds on) for details.
+It is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See [`LICENSE`](LICENSE) and [`COPYING`](COPYING) (the GNU General Public License, which the LGPL builds on) for details.
