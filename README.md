@@ -320,6 +320,11 @@ For every hook that depends on Minecraft internals, and what to check when updat
 
 Pigs, sheep and cats are matched by registry id (`minecraft:pig`, and so on), not by class. Mojang has been moving these classes between packages, so this keeps the mod working when they move again.
 
+## Support
+
+MobTweaks is free and always will be. If you'd like to support its development, you can on
+[Ko-fi](https://ko-fi.com/mylesgit).
+
 ## Credits
 
 Wolf pack howls (`src/main/resources/assets/mobtweaks/sounds/wolf_pack/`) by **DRAGON-STUDIO** on Pixabay, used under the [Pixabay Content License](https://pixabay.com/service/license-summary/):
